@@ -1,6 +1,4 @@
-# SDVX Controller
-
-A 3D-printed SOUND VOLTEX controller with seven buttons, two knobs, and an Arduino Leonardo.
+hi
 
 ![Finished SDVX controller](media/controller/complete.jpg)
 
